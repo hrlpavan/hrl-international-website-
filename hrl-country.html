@@ -829,8 +829,8 @@
       <p class="section-desc">Issued to every member from the Community registry, styled after the DEV Flag.</p>
     </div>
     <div class="hc-card-wrap">
-      <img src="assets/hrl-country-citizen-card.svg" alt="HRL-0001 Founder Citizen ID card — Pavan Kumar Sadashiv" />
-      <img src="assets/hrl-country-citizen-card-apoorvi.svg" alt="HRL-0002 CEO Citizen ID card — Apoorvi Vijay" />
+      <img src="assets/hrl-country-citizen-card.svg" alt="HRL-0001 Founder Citizen ID card: Pavan Kumar Sadashiv" />
+      <img src="assets/hrl-country-citizen-card-apoorvi.svg" alt="HRL-0002 CEO Citizen ID card: Apoorvi Vijay" />
     </div>
     <div class="bento-grid-2x2">
       <div class="bento-card">
@@ -910,7 +910,7 @@
             <code id="outPubKey"></code>
           </div>
           <div class="hc-kv">
-            <b>Secret Key (256-bit Hex · SAVE NOW — Never Sent or Stored on Server)</b>
+            <b>Secret Key (256-bit Hex · SAVE NOW: Never Sent or Stored on Server)</b>
             <code class="secret" id="outSecretKey"></code>
           </div>
           <div class="hc-kv">
@@ -1086,7 +1086,7 @@
       pending.forEach((p, idx) => {
         rows.push(`
           <tr>
-            <td><span style="color:var(--text-muted);">—</span></td>
+            <td><span style="color:var(--text-muted);">, </span></td>
             <td><strong>${esc(p.name)}</strong><br/><span style="font-size:12.5px;color:var(--text-muted);">@${esc(p.handle)} · Candidate</span></td>
             <td><span class="hc-addr" title="Click to copy ${esc(p.candidate_id)}" data-copy="${esc(p.candidate_id)}">${esc(shortHex(p.candidate_id, 12, 8))}</span></td>
             <td><span class="hc-pill">visitor</span></td>
@@ -1189,7 +1189,7 @@
       a.download = `hrl-country-${lastMinted.handle}-keystore.json`;
       a.click();
       URL.revokeObjectURL(a.href);
-      showToast('Keystore downloaded — keep secret_key safe');
+      showToast('Keystore downloaded, keep secret_key safe');
     }
 
     function copyAdmissionCmd() {
